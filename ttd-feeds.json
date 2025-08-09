@@ -1,0 +1,1394 @@
+{
+    "feed_metadata": {
+        "shard_id": 0,
+        "total_shards_count": 1,
+        "processing_instruction": "PROCESS_AS_SNAPSHOT",
+        "nonce": 202113041501
+    },
+    "products": [
+        {
+            "id": "product-1",
+            "title": {
+                "localized_texts": [
+                    {
+                        "language_code": "en",
+                        "text": "IMG Worlds of Adventure Dubai"
+                    }
+                ]
+            },
+            "description": {
+                "localized_texts": [
+                    {
+                        "language_code": "en",
+                        "text": "<p>IMG Worlds of Adventure is Dubai's premier indoor theme park and one of the largest of its kind globally, spanning over 1.5 million square feet. Developed by the Ilyas & Mustafa Galadari (IMG Group), it stands as the region's first mega-themed entertainment destination. Located within Dubailand's City of Arabia, the park is easily accessible via IMG Boulevard, which also hosts key attractions like The Haunted Hotel and Adventure Photography.</p>"
+                    }
+                ]
+            },
+            "rating": {
+                "average_value": 1,
+                "rating_count": 0
+            },
+            "product_features": [
+                {
+                    "feature_type": "TEXT_FEATURE_HIGHLIGHT",
+                    "value": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Marvel Zone"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "feature_type": "TEXT_FEATURE_INCLUSION",
+                    "value": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Cartoon Network Zone"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "feature_type": "TEXT_FEATURE_INCLUSION",
+                    "value": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Lost Valley Dinosaur Adventure"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "feature_type": "TEXT_FEATURE_MUST_KNOW",
+                    "value": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "IMG Boulevard"
+                            }
+                        ]
+                    }
+                }
+            ],
+            "options": [
+                {
+                    "id": "option-1",
+                    "title": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Standard Experience"
+                            }
+                        ]
+                    },
+                    "landing_page": {
+                        "url": "http://3.133.136.37:3000/experience-detail/img-worlds-of-adventure-dubai/680c951443786eae908054a6"
+                    },
+                    "landing_page_list_view": {
+                        "url": "http://3.133.136.37:3000/experience-detail/img-worlds-of-adventure-dubai/680c951443786eae908054a6"
+                    },
+                    "duration_sec": 28800,
+                    "cancellation_policy": {
+                        "refund_conditions": [
+                            {
+                                "min_duration_before_start_time_sec": 86400,
+                                "refund_percent": 100
+                            }
+                        ]
+                    },
+                    "option_categories": [
+                        {
+                            "label": "tours"
+                        },
+                        {
+                            "label": "theme-park"
+                        }
+                    ],
+                    "price_options": [
+                        {
+                            "id": "option-1-adult",
+                            "title": "Adult (14+)",
+                            "price": {
+                                "currency_code": "EUR",
+                                "units": 52,
+                                "nanos": 20000000
+                            },
+                            "fees_and_taxes": {
+                                "per_ticket_fee": {
+                                    "currency_code": "EUR",
+                                    "units": 1
+                                },
+                                "per_ticket_tax": {
+                                    "currency_code": "EUR",
+                                    "units": 1
+                                }
+                            }
+                        }
+                    ]
+                }
+            ],
+            "related_media": [
+                {
+                    "url": "http://3.133.136.37:5000/uploads/photos/photo-1753960651544-3.jpeg",
+                    "type": "MEDIA_TYPE_PHOTO"
+                },
+                {
+                    "url": "http://3.133.136.37:5000/uploads/photos/photo-1753960651595-4.jpeg",
+                    "type": "MEDIA_TYPE_PHOTO",
+                    "attribution": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Destination Master"
+                            }
+                        ]
+                    }
+                }
+            ],
+            "operator": {
+                "google_business_profile_name": {
+                    "localized_texts": [
+                        {
+                            "language_code": "en",
+                            "text": "Destination Master"
+                        }
+                    ]
+                },
+                "locations": [
+                    {
+                        "location": {
+                            "place_info": {
+                                "name": "Destination Master",
+                                "phone_number": "+971-4-000-0000",
+                                "website_url": "http://3.133.136.37:3000",
+                                "unstructured_address": "UAE"
+                            }
+                        }
+                    }
+                ]
+            },
+            "inventory_type": "INVENTORY_TYPE_DEFAULT",
+            "confirmation_type": "CONFIRMATION_TYPE_INSTANT",
+            "fulfillment_type": {
+                "mobile": true,
+                "print_at_home": false,
+                "pickup": false
+            }
+        },
+        {
+            "id": "product-2",
+            "title": {
+                "localized_texts": [
+                    {
+                        "language_code": "en",
+                        "text": "Louvre Museum - Abu Dhabi"
+                    }
+                ]
+            },
+            "description": {
+                "localized_texts": [
+                    {
+                        "language_code": "en",
+                        "text": "<p>Discover the breathtaking Louvre Abu Dhabi, a masterpiece of art and architecture on Saadiyat Island. Beneath its iconic dome, enjoy stunning views of the sea and Abu Dhabi's skyline while exploring 55 distinct buildings housing galleries, a children's museum, exhibitions, a boutique shop, and exquisite dining options. (Closed on All Mondays)</p>"
+                    }
+                ]
+            },
+            "rating": {
+                "average_value": 0,
+                "rating_count": 0
+            },
+            "product_features": [
+                {
+                    "feature_type": "TEXT_FEATURE_HIGHLIGHT",
+                    "value": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Wheelchair accessible"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "feature_type": "TEXT_FEATURE_INCLUSION",
+                    "value": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Stroller accessible"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "feature_type": "TEXT_FEATURE_INCLUSION",
+                    "value": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Gift shop"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "feature_type": "TEXT_FEATURE_MUST_KNOW",
+                    "value": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Cafe"
+                            }
+                        ]
+                    }
+                }
+            ],
+            "options": [
+                {
+                    "id": "option-2",
+                    "title": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Standard Experience"
+                            }
+                        ]
+                    },
+                    "landing_page": {
+                        "url": "http://3.133.136.37:3000/experience-detail/louvre-museum---abu-dhabi/688f2271d7eba72e7a259596"
+                    },
+                    "landing_page_list_view": {
+                        "url": "http://3.133.136.37:3000/experience-detail/louvre-museum---abu-dhabi/688f2271d7eba72e7a259596"
+                    },
+                    "duration_sec": 7200,
+                    "cancellation_policy": {
+                        "refund_conditions": [
+                            {
+                                "min_duration_before_start_time_sec": 86400,
+                                "refund_percent": 100
+                            }
+                        ]
+                    },
+                    "option_categories": [
+                        {
+                            "label": "tours"
+                        },
+                        {
+                            "label": "tour"
+                        }
+                    ],
+                    "price_options": [
+                        {
+                            "id": "option-2-adult",
+                            "title": "Adult (14+)",
+                            "price": {
+                                "currency_code": "EUR",
+                                "units": 13,
+                                "nanos": 642500000
+                            },
+                            "fees_and_taxes": {
+                                "per_ticket_fee": {
+                                    "currency_code": "EUR",
+                                    "units": 1
+                                },
+                                "per_ticket_tax": {
+                                    "currency_code": "EUR",
+                                    "units": 1
+                                }
+                            }
+                        }
+                    ]
+                }
+            ],
+            "related_media": [
+                {
+                    "url": "http://3.133.136.37:5000/uploads/photos/photo-1754210929637-0.jpeg",
+                    "type": "MEDIA_TYPE_PHOTO"
+                },
+                {
+                    "url": "http://3.133.136.37:5000/uploads/photos/photo-1754210929638-1.jpeg",
+                    "type": "MEDIA_TYPE_PHOTO",
+                    "attribution": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Destination Master"
+                            }
+                        ]
+                    }
+                }
+            ],
+            "operator": {
+                "google_business_profile_name": {
+                    "localized_texts": [
+                        {
+                            "language_code": "en",
+                            "text": "Destination Master"
+                        }
+                    ]
+                },
+                "locations": [
+                    {
+                        "location": {
+                            "place_info": {
+                                "name": "Destination Master",
+                                "phone_number": "+971-2-600-565566",
+                                "website_url": "http://3.133.136.37:3000",
+                                "unstructured_address": "UAE"
+                            }
+                        }
+                    }
+                ]
+            },
+            "inventory_type": "INVENTORY_TYPE_DEFAULT",
+            "confirmation_type": "CONFIRMATION_TYPE_INSTANT",
+            "fulfillment_type": {
+                "mobile": true,
+                "print_at_home": false,
+                "pickup": false
+            }
+        },
+        {
+            "id": "product-3",
+            "title": {
+                "localized_texts": [
+                    {
+                        "language_code": "en",
+                        "text": "Qasr Al Watan"
+                    }
+                ]
+            },
+            "description": {
+                "localized_texts": [
+                    {
+                        "language_code": "en",
+                        "text": "<p>Step into the majestic Qasr Al Watan, the Palace of the Nation, a stunning highlight of Abu Dhabi's Presidential Palace complex. More than a government hub, this architectural masterpiece offers a deep dive into Emirati culture, heritage, and artistry, welcoming visitors to explore its opulent halls and lush grounds.</p>"
+                    }
+                ]
+            },
+            "rating": {
+                "average_value": 0,
+                "rating_count": 0
+            },
+            "product_features": [
+                {
+                    "feature_type": "TEXT_FEATURE_HIGHLIGHT",
+                    "value": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Wheelchair accessible"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "feature_type": "TEXT_FEATURE_INCLUSION",
+                    "value": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Stroller accessible"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "feature_type": "TEXT_FEATURE_INCLUSION",
+                    "value": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Library"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "feature_type": "TEXT_FEATURE_MUST_KNOW",
+                    "value": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Cultural exhibits"
+                            }
+                        ]
+                    }
+                }
+            ],
+            "options": [
+                {
+                    "id": "option-3",
+                    "title": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Standard Experience"
+                            }
+                        ]
+                    },
+                    "landing_page": {
+                        "url": "http://3.133.136.37:3000/experience-detail/qasr-al-watan/688f20a4d7eba72e7a25946e"
+                    },
+                    "landing_page_list_view": {
+                        "url": "http://3.133.136.37:3000/experience-detail/qasr-al-watan/688f20a4d7eba72e7a25946e"
+                    },
+                    "duration_sec": 5400,
+                    "cancellation_policy": {
+                        "refund_conditions": [
+                            {
+                                "min_duration_before_start_time_sec": 86400,
+                                "refund_percent": 100
+                            }
+                        ]
+                    },
+                    "option_categories": [
+                        {
+                            "label": "tours"
+                        },
+                        {
+                            "label": "tour"
+                        }
+                    ],
+                    "price_options": [
+                        {
+                            "id": "option-3-adult",
+                            "title": "Adult (14+)",
+                            "price": {
+                                "currency_code": "EUR",
+                                "units": 12,
+                                "nanos": 716000000
+                            },
+                            "fees_and_taxes": {
+                                "per_ticket_fee": {
+                                    "currency_code": "EUR",
+                                    "units": 1
+                                },
+                                "per_ticket_tax": {
+                                    "currency_code": "EUR",
+                                    "units": 1
+                                }
+                            }
+                        }
+                    ]
+                }
+            ],
+            "related_media": [
+                {
+                    "url": "http://3.133.136.37:5000/uploads/photos/photo-1754213775760-4.jpeg",
+                    "type": "MEDIA_TYPE_PHOTO"
+                },
+                {
+                    "url": "http://3.133.136.37:5000/uploads/photos/photo-1754210467979-2.jpeg",
+                    "type": "MEDIA_TYPE_PHOTO",
+                    "attribution": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Destination Master"
+                            }
+                        ]
+                    }
+                }
+            ],
+            "operator": {
+                "google_business_profile_name": {
+                    "localized_texts": [
+                        {
+                            "language_code": "en",
+                            "text": "Destination Master"
+                        }
+                    ]
+                },
+                "locations": [
+                    {
+                        "location": {
+                            "place_info": {
+                                "name": "Destination Master",
+                                "phone_number": "+971-600-544442",
+                                "website_url": "http://3.133.136.37:3000",
+                                "unstructured_address": "UAE"
+                            }
+                        }
+                    }
+                ]
+            },
+            "inventory_type": "INVENTORY_TYPE_DEFAULT",
+            "confirmation_type": "CONFIRMATION_TYPE_INSTANT",
+            "fulfillment_type": {
+                "mobile": true,
+                "print_at_home": false,
+                "pickup": false
+            }
+        },
+        {
+            "id": "product-4",
+            "title": {
+                "localized_texts": [
+                    {
+                        "language_code": "en",
+                        "text": "Warner Bros World Abu Dhabi"
+                    }
+                ]
+            },
+            "description": {
+                "localized_texts": [
+                    {
+                        "language_code": "en",
+                        "text": "<p>Travel back to the prehistoric times with the Flintstones or join the greatest DC superheroes with this Warner Bros World Abu Dhabi unlimited access ticket. Step into the action-packed worlds to experience 29 exhilarating rides with your favorite Warner Bros characters.</p>"
+                    }
+                ]
+            },
+            "rating": {
+                "average_value": 0,
+                "rating_count": 0
+            },
+            "product_features": [
+                {
+                    "feature_type": "TEXT_FEATURE_HIGHLIGHT",
+                    "value": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Wheelchair accessible"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "feature_type": "TEXT_FEATURE_INCLUSION",
+                    "value": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Live shows"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "feature_type": "TEXT_FEATURE_INCLUSION",
+                    "value": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Rides and attractions"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "feature_type": "TEXT_FEATURE_MUST_KNOW",
+                    "value": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Cafes and restaurants"
+                            }
+                        ]
+                    }
+                }
+            ],
+            "options": [
+                {
+                    "id": "option-4",
+                    "title": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Standard Experience"
+                            }
+                        ]
+                    },
+                    "landing_page": {
+                        "url": "http://3.133.136.37:3000/experience-detail/warner-bros-world-abu-dhabi/688f1ee8d7eba72e7a25924d"
+                    },
+                    "landing_page_list_view": {
+                        "url": "http://3.133.136.37:3000/experience-detail/warner-bros-world-abu-dhabi/688f1ee8d7eba72e7a25924d"
+                    },
+                    "duration_sec": 25200,
+                    "cancellation_policy": {
+                        "refund_conditions": [
+                            {
+                                "min_duration_before_start_time_sec": 86400,
+                                "refund_percent": 100
+                            }
+                        ]
+                    },
+                    "option_categories": [
+                        {
+                            "label": "tours"
+                        },
+                        {
+                            "label": "theme-park"
+                        }
+                    ],
+                    "price_options": [
+                        {
+                            "id": "option-4-adult",
+                            "title": "Adult (14+)",
+                            "price": {
+                                "currency_code": "EUR",
+                                "units": 79,
+                                "nanos": 764000000
+                            },
+                            "fees_and_taxes": {
+                                "per_ticket_fee": {
+                                    "currency_code": "EUR",
+                                    "units": 1
+                                },
+                                "per_ticket_tax": {
+                                    "currency_code": "EUR",
+                                    "units": 1
+                                }
+                            }
+                        }
+                    ]
+                }
+            ],
+            "related_media": [
+                {
+                    "url": "http://3.133.136.37:5000/uploads/photos/photo-1754210024027-0.jpeg",
+                    "type": "MEDIA_TYPE_PHOTO"
+                },
+                {
+                    "url": "http://3.133.136.37:5000/uploads/photos/photo-1754210024034-1.jpeg",
+                    "type": "MEDIA_TYPE_PHOTO",
+                    "attribution": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Destination Master"
+                            }
+                        ]
+                    }
+                }
+            ],
+            "operator": {
+                "google_business_profile_name": {
+                    "localized_texts": [
+                        {
+                            "language_code": "en",
+                            "text": "Destination Master"
+                        }
+                    ]
+                },
+                "locations": [
+                    {
+                        "location": {
+                            "place_info": {
+                                "name": "Destination Master",
+                                "phone_number": "+971-600-511115",
+                                "website_url": "http://3.133.136.37:3000",
+                                "unstructured_address": "UAE"
+                            }
+                        }
+                    }
+                ]
+            },
+            "inventory_type": "INVENTORY_TYPE_DEFAULT",
+            "confirmation_type": "CONFIRMATION_TYPE_INSTANT",
+            "fulfillment_type": {
+                "mobile": true,
+                "print_at_home": false,
+                "pickup": false
+            }
+        },
+        {
+            "id": "product-5",
+            "title": {
+                "localized_texts": [
+                    {
+                        "language_code": "en",
+                        "text": "Sea World Abu Dhabi"
+                    }
+                ]
+            },
+            "description": {
+                "localized_texts": [
+                    {
+                        "language_code": "en",
+                        "text": "<p>Discover the wonders of the ocean at SeaWorld Abu Dhabi, the region's first Marine Life Theme Park on Yas Island. Journey through eight immersive realms, from icy poles to vibrant tropics, and explore the beauty of marine life like never before.</p>"
+                    }
+                ]
+            },
+            "rating": {
+                "average_value": 0,
+                "rating_count": 0
+            },
+            "product_features": [
+                {
+                    "feature_type": "TEXT_FEATURE_HIGHLIGHT",
+                    "value": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Wheelchair accessible"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "feature_type": "TEXT_FEATURE_INCLUSION",
+                    "value": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Stroller accessible"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "feature_type": "TEXT_FEATURE_INCLUSION",
+                    "value": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Marine research exhibits"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "feature_type": "TEXT_FEATURE_MUST_KNOW",
+                    "value": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "360 multimedia ride"
+                            }
+                        ]
+                    }
+                }
+            ],
+            "options": [
+                {
+                    "id": "option-5",
+                    "title": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Standard Experience"
+                            }
+                        ]
+                    },
+                    "landing_page": {
+                        "url": "http://3.133.136.37:3000/experience-detail/sea-world-abu-dhabi/688f1d96d7eba72e7a25903c"
+                    },
+                    "landing_page_list_view": {
+                        "url": "http://3.133.136.37:3000/experience-detail/sea-world-abu-dhabi/688f1d96d7eba72e7a25903c"
+                    },
+                    "duration_sec": 19800,
+                    "cancellation_policy": {
+                        "refund_conditions": [
+                            {
+                                "min_duration_before_start_time_sec": 86400,
+                                "refund_percent": 100
+                            }
+                        ]
+                    },
+                    "option_categories": [
+                        {
+                            "label": "tours"
+                        },
+                        {
+                            "label": "theme-park"
+                        }
+                    ],
+                    "price_options": [
+                        {
+                            "id": "option-5-adult",
+                            "title": "Adult (14+)",
+                            "price": {
+                                "currency_code": "EUR",
+                                "units": 86,
+                                "nanos": 700000000
+                            },
+                            "fees_and_taxes": {
+                                "per_ticket_fee": {
+                                    "currency_code": "EUR",
+                                    "units": 1
+                                },
+                                "per_ticket_tax": {
+                                    "currency_code": "EUR",
+                                    "units": 1
+                                }
+                            }
+                        }
+                    ]
+                }
+            ],
+            "related_media": [
+                {
+                    "url": "http://3.133.136.37:5000/uploads/photos/photo-1754209686802-0.jpeg",
+                    "type": "MEDIA_TYPE_PHOTO"
+                },
+                {
+                    "url": "http://3.133.136.37:5000/uploads/photos/photo-1754209686808-1.jpeg",
+                    "type": "MEDIA_TYPE_PHOTO",
+                    "attribution": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Destination Master"
+                            }
+                        ]
+                    }
+                }
+            ],
+            "operator": {
+                "google_business_profile_name": {
+                    "localized_texts": [
+                        {
+                            "language_code": "en",
+                            "text": "Destination Master"
+                        }
+                    ]
+                },
+                "locations": [
+                    {
+                        "location": {
+                            "place_info": {
+                                "name": "Destination Master",
+                                "phone_number": "+971-600-511115",
+                                "website_url": "http://3.133.136.37:3000",
+                                "unstructured_address": "UAE"
+                            }
+                        }
+                    }
+                ]
+            },
+            "inventory_type": "INVENTORY_TYPE_DEFAULT",
+            "confirmation_type": "CONFIRMATION_TYPE_INSTANT",
+            "fulfillment_type": {
+                "mobile": true,
+                "print_at_home": false,
+                "pickup": false
+            }
+        },
+        {
+            "id": "product-6",
+            "title": {
+                "localized_texts": [
+                    {
+                        "language_code": "en",
+                        "text": "Heineken Experience"
+                    }
+                ]
+            },
+            "description": {
+                "localized_texts": [
+                    {
+                        "language_code": "en",
+                        "text": "<p>The renowned Heineken® Brewery was established in 1867, yet the 21st century continues to be a fantastic period for beer lovers in central Amsterdam. This attraction, which is both interactive and partially guided, is situated in the former Heineken® brewery and offers several tastings along with complimentary beer, making it a top destination for beer enthusiasts and a must-visit experience in Amsterdam. Come ready to enjoy your Heineken Experience!</p>"
+                    }
+                ]
+            },
+            "rating": {
+                "average_value": 0,
+                "rating_count": 0
+            },
+            "product_features": [
+                {
+                    "feature_type": "TEXT_FEATURE_HIGHLIGHT",
+                    "value": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Beer tastings"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "feature_type": "TEXT_FEATURE_INCLUSION",
+                    "value": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Guided tour"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "feature_type": "TEXT_FEATURE_INCLUSION",
+                    "value": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Interactive experience"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "feature_type": "TEXT_FEATURE_MUST_KNOW",
+                    "value": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Multilingual displays"
+                            }
+                        ]
+                    }
+                }
+            ],
+            "options": [
+                {
+                    "id": "option-6",
+                    "title": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Standard Experience"
+                            }
+                        ]
+                    },
+                    "landing_page": {
+                        "url": "http://3.133.136.37:3000/experience-detail/heineken-experience/682c1f9ad7eba72e7a23d85e"
+                    },
+                    "landing_page_list_view": {
+                        "url": "http://3.133.136.37:3000/experience-detail/heineken-experience/682c1f9ad7eba72e7a23d85e"
+                    },
+                    "duration_sec": 5400,
+                    "cancellation_policy": {
+                        "refund_conditions": [
+                            {
+                                "min_duration_before_start_time_sec": 86400,
+                                "refund_percent": 100
+                            }
+                        ]
+                    },
+                    "option_categories": [
+                        {
+                            "label": "tours"
+                        },
+                        {
+                            "label": "tour"
+                        }
+                    ],
+                    "price_options": [
+                        {
+                            "id": "option-6-adult",
+                            "title": "Adult (14+)",
+                            "price": {
+                                "currency_code": "EUR",
+                                "units": 23,
+                                "nanos": 664000000
+                            },
+                            "fees_and_taxes": {
+                                "per_ticket_fee": {
+                                    "currency_code": "EUR",
+                                    "units": 1
+                                },
+                                "per_ticket_tax": {
+                                    "currency_code": "EUR",
+                                    "units": 1
+                                }
+                            }
+                        }
+                    ]
+                }
+            ],
+            "related_media": [
+                {
+                    "url": "http://3.133.136.37:5000/uploads/photos/photo-1747892217894-4.jpeg",
+                    "type": "MEDIA_TYPE_PHOTO"
+                },
+                {
+                    "url": "http://3.133.136.37:5000/uploads/photos/photo-1747892217890-1.jpeg",
+                    "type": "MEDIA_TYPE_PHOTO",
+                    "attribution": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Destination Master"
+                            }
+                        ]
+                    }
+                }
+            ],
+            "operator": {
+                "google_business_profile_name": {
+                    "localized_texts": [
+                        {
+                            "language_code": "en",
+                            "text": "Destination Master"
+                        }
+                    ]
+                },
+                "locations": [
+                    {
+                        "location": {
+                            "place_info": {
+                                "name": "Destination Master",
+                                "phone_number": "+31-20-721-5300",
+                                "website_url": "http://3.133.136.37:3000",
+                                "unstructured_address": "UAE"
+                            }
+                        }
+                    }
+                ]
+            },
+            "inventory_type": "INVENTORY_TYPE_DEFAULT",
+            "confirmation_type": "CONFIRMATION_TYPE_INSTANT",
+            "fulfillment_type": {
+                "mobile": true,
+                "print_at_home": false,
+                "pickup": false
+            }
+        },
+        {
+            "id": "product-7",
+            "title": {
+                "localized_texts": [
+                    {
+                        "language_code": "en",
+                        "text": "Aya Universe"
+                    }
+                ]
+            },
+            "description": {
+                "localized_texts": [
+                    {
+                        "language_code": "en",
+                        "text": "<p>Step into a world of wonder at AYA Universe, a 40,000-square-foot immersive entertainment park located in Dubai's Wafi City Mall. This cutting-edge attraction features 12 unique interactive zones—Aurora, The Source, Drift, Outland, The Pool, The River, The Falls, Celestia, Flora, Tides, Luna, and Harmonia—each designed to transport you to a different cosmic realm with captivating, dynamic experiences.</p>"
+                    }
+                ]
+            },
+            "rating": {
+                "average_value": 0,
+                "rating_count": 0
+            },
+            "product_features": [
+                {
+                    "feature_type": "TEXT_FEATURE_HIGHLIGHT",
+                    "value": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "LED tunnels"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "feature_type": "TEXT_FEATURE_INCLUSION",
+                    "value": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Immersive chambers"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "feature_type": "TEXT_FEATURE_INCLUSION",
+                    "value": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Sound and light show"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "feature_type": "TEXT_FEATURE_MUST_KNOW",
+                    "value": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Digital interactivity"
+                            }
+                        ]
+                    }
+                }
+            ],
+            "options": [
+                {
+                    "id": "option-7",
+                    "title": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Standard Experience"
+                            }
+                        ]
+                    },
+                    "landing_page": {
+                        "url": "http://3.133.136.37:3000/experience-detail/aya-universe/688f1795d7eba72e7a258c87"
+                    },
+                    "landing_page_list_view": {
+                        "url": "http://3.133.136.37:3000/experience-detail/aya-universe/688f1795d7eba72e7a258c87"
+                    },
+                    "duration_sec": 3600,
+                    "cancellation_policy": {
+                        "refund_conditions": [
+                            {
+                                "min_duration_before_start_time_sec": 86400,
+                                "refund_percent": 100
+                            }
+                        ]
+                    },
+                    "option_categories": [
+                        {
+                            "label": "tours"
+                        },
+                        {
+                            "label": "amusement-park"
+                        }
+                    ],
+                    "price_options": [
+                        {
+                            "id": "option-7-adult",
+                            "title": "Adult (14+)",
+                            "price": {
+                                "currency_code": "EUR",
+                                "units": 28,
+                                "nanos": 900000000
+                            },
+                            "fees_and_taxes": {
+                                "per_ticket_fee": {
+                                    "currency_code": "EUR",
+                                    "units": 1
+                                },
+                                "per_ticket_tax": {
+                                    "currency_code": "EUR",
+                                    "units": 1
+                                }
+                            }
+                        }
+                    ]
+                }
+            ],
+            "related_media": [
+                {
+                    "url": "http://3.133.136.37:5000/uploads/photos/photo-1754208149453-0.jpeg",
+                    "type": "MEDIA_TYPE_PHOTO"
+                },
+                {
+                    "url": "http://3.133.136.37:5000/uploads/photos/photo-1754208149474-1.jpeg",
+                    "type": "MEDIA_TYPE_PHOTO",
+                    "attribution": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Destination Master"
+                            }
+                        ]
+                    }
+                }
+            ],
+            "operator": {
+                "google_business_profile_name": {
+                    "localized_texts": [
+                        {
+                            "language_code": "en",
+                            "text": "Destination Master"
+                        }
+                    ]
+                },
+                "locations": [
+                    {
+                        "location": {
+                            "place_info": {
+                                "name": "Destination Master",
+                                "phone_number": "+971-4-324-4555",
+                                "website_url": "http://3.133.136.37:3000",
+                                "unstructured_address": "UAE"
+                            }
+                        }
+                    }
+                ]
+            },
+            "inventory_type": "INVENTORY_TYPE_DEFAULT",
+            "confirmation_type": "CONFIRMATION_TYPE_INSTANT",
+            "fulfillment_type": {
+                "mobile": true,
+                "print_at_home": false,
+                "pickup": false
+            }
+        },
+        {
+            "id": "product-8",
+            "title": {
+                "localized_texts": [
+                    {
+                        "language_code": "en",
+                        "text": "The Dubai Balloon at Atlantis"
+                    }
+                ]
+            },
+            "description": {
+                "localized_texts": [
+                    {
+                        "language_code": "en",
+                        "text": "<p>Embark on an unforgettable journey with The Dubai Balloon, the UAE's premier aerial adventure, located at the iconic Palm Jumeirah. Ascend 300 meters into the sky for breathtaking, panoramic views of the Palm Jumeirah, the majestic Atlantis, and Dubai's stunning skyline.</p>"
+                    }
+                ]
+            },
+            "rating": {
+                "average_value": 0,
+                "rating_count": 0
+            },
+            "product_features": [
+                {
+                    "feature_type": "TEXT_FEATURE_HIGHLIGHT",
+                    "value": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Wheelchair accessible"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "feature_type": "TEXT_FEATURE_INCLUSION",
+                    "value": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Stroller accessible"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "feature_type": "TEXT_FEATURE_INCLUSION",
+                    "value": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Panoramic views"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "feature_type": "TEXT_FEATURE_MUST_KNOW",
+                    "value": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Photo opportunity"
+                            }
+                        ]
+                    }
+                }
+            ],
+            "options": [
+                {
+                    "id": "option-8",
+                    "title": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Standard Experience"
+                            }
+                        ]
+                    },
+                    "landing_page": {
+                        "url": "http://3.133.136.37:3000/experience-detail/the-dubai-balloon-at-atlantis/688f1247d7eba72e7a258bea"
+                    },
+                    "landing_page_list_view": {
+                        "url": "http://3.133.136.37:3000/experience-detail/the-dubai-balloon-at-atlantis/688f1247d7eba72e7a258bea"
+                    },
+                    "duration_sec": 1050,
+                    "cancellation_policy": {
+                        "refund_conditions": [
+                            {
+                                "min_duration_before_start_time_sec": 86400,
+                                "refund_percent": 100
+                            }
+                        ]
+                    },
+                    "option_categories": [
+                        {
+                            "label": "tours"
+                        },
+                        {
+                            "label": "adrenaline"
+                        }
+                    ],
+                    "price_options": [
+                        {
+                            "id": "option-8-adult",
+                            "title": "Adult (14+)",
+                            "price": {
+                                "currency_code": "EUR",
+                                "units": 42,
+                                "nanos": 772000000
+                            },
+                            "fees_and_taxes": {
+                                "per_ticket_fee": {
+                                    "currency_code": "EUR",
+                                    "units": 1
+                                },
+                                "per_ticket_tax": {
+                                    "currency_code": "EUR",
+                                    "units": 1
+                                }
+                            }
+                        }
+                    ]
+                }
+            ],
+            "related_media": [
+                {
+                    "url": "http://3.133.136.37:5000/uploads/photos/photo-1754206791355-0.jpeg",
+                    "type": "MEDIA_TYPE_PHOTO"
+                },
+                {
+                    "url": "http://3.133.136.37:5000/uploads/photos/photo-1754206791376-1.jpeg",
+                    "type": "MEDIA_TYPE_PHOTO",
+                    "attribution": {
+                        "localized_texts": [
+                            {
+                                "language_code": "en",
+                                "text": "Destination Master"
+                            }
+                        ]
+                    }
+                }
+            ],
+            "operator": {
+                "google_business_profile_name": {
+                    "localized_texts": [
+                        {
+                            "language_code": "en",
+                            "text": "Destination Master"
+                        }
+                    ]
+                },
+                "locations": [
+                    {
+                        "location": {
+                            "place_info": {
+                                "name": "Destination Master",
+                                "phone_number": "+971-4-426-2888",
+                                "website_url": "http://3.133.136.37:3000",
+                                "unstructured_address": "UAE"
+                            }
+                        }
+                    }
+                ]
+            },
+            "inventory_type": "INVENTORY_TYPE_DEFAULT",
+            "confirmation_type": "CONFIRMATION_TYPE_INSTANT",
+            "fulfillment_type": {
+                "mobile": true,
+                "print_at_home": false,
+                "pickup": false
+            }
+        }
+    ]
+}
